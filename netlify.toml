@@ -1,0 +1,21 @@
+# netlify.toml — Pathfinder deployment config
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+# Clean URL: /api/claude → serverless function
+[[redirects]]
+  from = "/api/claude"
+  to = "/.netlify/functions/claude"
+  status = 200
+  force = true
+
+# Security headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-XSS-Protection = "1; mode=block"

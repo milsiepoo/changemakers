@@ -1,0 +1,16 @@
+{
+  "name": "pathfinder-africa",
+  "version": "1.0.0",
+  "description": "AI-powered career matching for Africa & global development roles",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
